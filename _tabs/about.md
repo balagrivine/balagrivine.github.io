@@ -1,6 +1,6 @@
 ---
 icon: fas fa-info-circle
-order: 4
+order: 5
 ---
 
 I'm Bala Grivine, a software engineer interested in systems programming, databases, and low-level software design.

@@ -32,8 +32,6 @@ analytics:
   google:
     id:
 
-paginate: 10
-
 permalink: /posts/:title/
 
 markdown: kramdown
