@@ -20,7 +20,10 @@ social:
 # Leave blank to follow system preference, or set to "light" / "dark"
 theme_mode:
 
-avatar: /assets/img/avatar.jpg
+avatar: /assets/img/avatar.png
+
+# Image shown in link previews when the site is shared (Open Graph / Twitter card)
+social_preview_image: /assets/img/avatar.png
 
 # Sidebar social icons — set to true to show
 toc: true
