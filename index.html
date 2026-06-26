@@ -1,3 +1,86 @@
 ---
 layout: home
 ---
+
+<section class="dedication" aria-label="A dedication">
+  <p class="dedication__eyebrow">A dedication</p>
+
+  <h2 class="dedication__title">Latasha gave me this domain name</h2>
+
+  <p class="dedication__body">
+    <a href="https://misterbalag.com" rel="noopener">misterbalag.com</a> — a name that
+    carries my own, <em>Bala Grivine</em>, and wears it majestically. It was a gift from
+    <strong>Latasha</strong>, and every word I publish here lives under it. This page is for her.
+  </p>
+
+  <p class="dedication__sign">— with gratitude</p>
+</section>
+
+<style>
+  .dedication {
+    margin-bottom: 2rem;
+    padding: 1.75rem 1.9rem;
+    border-radius: 0.75rem;
+    background: var(--card-bg, var(--main-bg));
+    border: 1px solid var(--card-border-color, var(--main-border-color));
+    box-shadow: var(--card-box-shadow, none);
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* a quiet majestic accent rail */
+  .dedication::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 4px;
+    background: linear-gradient(180deg, #d4a017, #b8860b);
+  }
+
+  .dedication__eyebrow {
+    margin: 0 0 0.4rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #b8860b;
+  }
+
+  .dedication__title {
+    margin: 0 0 0.85rem;
+    font-size: 1.6rem;
+    line-height: 1.25;
+    font-weight: 700;
+    text-wrap: balance;
+    color: var(--heading-color, var(--text-color));
+  }
+
+  .dedication__body {
+    margin: 0;
+    max-width: 60ch;
+    font-size: 1.02rem;
+    line-height: 1.7;
+    color: var(--text-color);
+  }
+
+  .dedication__body a {
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .dedication__sign {
+    margin: 1rem 0 0;
+    font-style: italic;
+    font-size: 0.92rem;
+    color: var(--text-muted-color, var(--text-color));
+  }
+
+  @media (min-width: 768px) {
+    .dedication {
+      padding: 2.1rem 2.3rem;
+    }
+    .dedication__title {
+      font-size: 1.85rem;
+    }
+  }
+</style>
