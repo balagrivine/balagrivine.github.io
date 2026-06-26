@@ -1,10 +1,8 @@
 ---
-layout: default
+layout: page
 ---
 
 {% include lang.html %}
-
-<h1 class="dynamic-title">{{ page.title }}</h1>
 
 {% assign posts = site.posts | where_exp: 'item', 'item.hidden != true' %}
 
