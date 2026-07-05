@@ -43,7 +43,7 @@ while (written < nbyte){
 Another common mistake is treating a short write as a failure. For example;
 
 ```c
-char *buffer = 'Hello world';
+char *buffer = "Hello world";
 int nbyte = sizeof(buffer);
 
 ssize_t ret = write(fd, buffer, nbyte);
