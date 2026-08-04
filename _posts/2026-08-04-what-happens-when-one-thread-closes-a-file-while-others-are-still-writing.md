@@ -15,7 +15,7 @@ Picture this;
 ```c
 fd = open("file.txt", O_CREAT | O_RDWR | O_APPEND, 0644);
 
-buf = 'Hello world';
+buf = "Hello world";
 buf_size = strlen(buf);
 
 /*Thread A enters write*/
@@ -66,7 +66,7 @@ Scenario 2;
 ```c
 fd = open("file.txt", O_CREAT | O_RDWR | O_APPEND, 0644);
 
-buf = 'Hello world';
+buf = "Hello world";
 buf_size = strlen(buf);
 
 /*Thread A successfully writes to the file and returns the number of bytes written*/
