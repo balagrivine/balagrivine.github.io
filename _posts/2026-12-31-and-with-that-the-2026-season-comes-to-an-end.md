@@ -32,7 +32,7 @@ It's funny how you sometimes get so accustomed to having certain people around t
 
 I'm genuinely happy for you, Sifuna. Here's to bigger opportunities and even greater things ahead. You'll definitely be missed!
 
-## I finally got myself a bicycle 🚴
+## I finally got myself a bicycle 
 
 Somewhere around April/May, I was going through quite a stressful period, and I remember feeling like I needed something outside the usual work routine. Something that would give me a little breathing room.
 
