@@ -3,7 +3,7 @@ title: "And with that the 2026 season comes to an end..."
 date: 2026-12-31 11:30:00 +0300
 categories: [Personal]
 tags: ["2026", engineering, yearinreview]
-description: "A look back at the people, projects, rides, and experiences that made 2026 memorable."
+description: "Thengiuu all"
 # Add the same cover image used on the 2025 post here once its asset path is confirmed.
 # image: /assets/img/posts/your-2025-cover-image.jpg
 ---
@@ -34,13 +34,11 @@ I'm genuinely happy for you, Sifuna. Here's to bigger opportunities and even gre
 
 ## I finally got myself a bicycle 
 
-Somewhere around April/May, I was going through quite a stressful period, and I remember feeling like I needed something outside the usual work routine. Something that would give me a little breathing room.
+Somewhere around April/May, I was going through quite a stressful period, and I remember feeling like I needed something outside the usual work routine.
 
 Getting a bicycle turned out to be one of the best decisions I made this year.
 
 What started as an attempt to find an escape from the occasional work stress has slowly become something I genuinely look forward to. It's become my companion, my little tool for destressing, and a way to enjoy my personal time.
-
-There's something incredibly refreshing about getting on the bike, going for a ride, and just having some time to yourself.
 
 I don't think I anticipated how much I'd come to appreciate this little addition to my life.
 
@@ -60,8 +58,6 @@ From contributing to open-source projects like TidesDB, TimeFusion, and Turborel
 
 It's been an incredibly rewarding experience.
 
-One thing I've come to appreciate is that there's so much engineering happening beneath the abstractions we interact with every day. The more I explore this space, the more curious I become about how things work at the lower levels.
-
 I think I've finally found the engineering problems I want to spend a significant part of my career solving.
 
 And if there's anything I'm carrying into 2027, it's this same curiosity, hopefully with even more hands-on experience, deeper technical understanding, and meaningful contributions to the projects shaping this space.
@@ -77,8 +73,6 @@ Both talks revolved around storage infrastructure, particularly durability and t
 There's something quite interesting about having spent so much time reading, experimenting, and working on a particular subject, then getting an opportunity to stand in front of other engineers and share some of what you've learned.
 
 It was a little surreal, honestly.
-
-Beyond the talks themselves, I really enjoyed meeting other engineers, having conversations around systems engineering, and getting exposed to the different kinds of problems people are working on.
 
 I think these experiences have also made me more comfortable sharing technical knowledge publicly. There's so much to learn from other engineers, and sometimes the best way to deepen your understanding of something is to try explaining it to someone else.
 
@@ -100,7 +94,7 @@ I'm grateful for everyone who played a part in making this year what it was. Som
 
 This section wouldn't be complete without appreciating a few people who've made my experience this year particularly memorable.
 
-First, Latasha.
+First, **Latasha** 😂I hate yiiuu.
 
 I think everyone needs that one person at work with whom they can be completely open, and Latasha has been that person for me.
 
@@ -108,11 +102,11 @@ I've shared some of my toughest moments at work with her this year, and she's co
 
 I can't count how many times I've found myself wanting to talk to her before making a major decision. That kind of friendship is something I genuinely don't take for granted.
 
-Thank you, Latasha, for being such an amazing person. I appreciate you more than you know.
+Thank you, **Latasha**, for being such an amazing person. I appreciate you more than you know.
 
-And of course, my all-time favourite team leads, Wilson and Nelson. You guys have been incredible. Thank you for the guidance, the support, the patience, and for continuously creating an environment where I get to learn, grow, and work on some really interesting engineering problems. I couldn't have asked for better people to learn from.
+And of course, my all-time favourite team leads, **Wilson** and **Nelson**. You guys have been incredible. Thank you for the guidance, the support, the patience, and for continuously creating an environment where I get to learn, grow, and work on some really interesting engineering problems. I couldn't have asked for better people to learn from.
 
-Another special mention goes to Caro Phoi.
+Another special mention goes to **Phoi**.
 
 We've spent what feels like almost an entire year working on what, to me, has been one of the most complicated software solutions we've delivered this year: the billing system for Oncology patients under SHA.
 
@@ -122,7 +116,7 @@ We eventually got to launch around November, and I honestly couldn't be happier 
 
 Thank you, Caro, for being an incredible teammate. We definitely earned that November launch!
 
-And finally, Anne Wanjiku.
+And finally, **Anne Wanjiku**.
 
 You were such an important part of my 2025 story, and I'm equally happy to see you move on to a better opportunity this year. Thank you once again for everything you've done and for the role you played in my journey. I wish you nothing but the very best in this next chapter of your career. You deserve it!
 
