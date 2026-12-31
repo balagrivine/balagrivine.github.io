@@ -46,7 +46,7 @@ I don't think I anticipated how much I'd come to appreciate this little addition
 
 Safe to say, the bike has earned its place as one of my favourite acquisitions of 2026. Here's to more rides and adventures in 2027!
 
-![My bicycle, which became one of my favourite companions in 2026](/assets/img/posts/2026-season-bike.webp)
+![My bicycle, which became one of my favourite companions in 2026](/assets/2026-season-bike.webp)
 
 ## I went big on storage infrastructure engineering
 
