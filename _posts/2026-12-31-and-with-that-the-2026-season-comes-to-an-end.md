@@ -2,7 +2,7 @@
 title: "And with that the 2026 season comes to an end..."
 date: 2026-12-31 11:30:00 +0300
 categories: [Personal]
-tags: [2026, engineering, yearinreview]
+tags: ["2026", engineering, yearinreview]
 description: "A look back at the people, projects, rides, and experiences that made 2026 memorable."
 # Add the same cover image used on the 2025 post here once its asset path is confirmed.
 # image: /assets/img/posts/your-2025-cover-image.jpg
