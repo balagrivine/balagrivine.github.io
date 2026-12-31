@@ -5,7 +5,8 @@ categories: [Personal]
 tags: ["2026", engineering, yearinreview]
 description: "Thengiuu all"
 # Add the same cover image used on the 2025 post here once its asset path is confirmed.
-# image: https://cdn.hashnode.com/res/hashnode/image/stock/unsplash/TamMbr4okv4/upload/09fc8e9b9293d1403ff0375724d4886a.jpeg
+image:
+  path: https://cdn.hashnode.com/res/hashnode/image/stock/unsplash/TamMbr4okv4/upload/09fc8e9b9293d1403ff0375724d4886a.jpeg
 ---
 
 And with that, another season comes to an end...
