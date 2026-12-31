@@ -20,7 +20,7 @@ I could probably write a million things about this year, but a few experiences l
 
 I think this has to be one of those experiences that brought mixed feelings.
 
-On one hand, I was genuinely excited because a good friend was finally unlocking a long-term career goal. Sifuna is now working as a Senior Platform Engineer, making some big bucks, and honestly, it has never felt better seeing someone close to you make that kind of progress.
+On one hand, I was genuinely excited because a good friend was finally unlocking a long-term career goal. Sifuna is now working as a Senior Platform Engineer, and honestly, it has never felt better seeing someone close to you make that kind of progress.
 
 But okay, I can't pretend I wasn't sad.
 
@@ -40,7 +40,7 @@ Getting a bicycle turned out to be one of the best decisions I made this year.
 
 What started as an attempt to find an escape from the occasional work stress has slowly become something I genuinely look forward to. It's become my companion, my little tool for destressing, and a way to enjoy my personal time.
 
-There's something incredibly refreshing about getting on the bike, going for a ride, and just having some time to yourself. No work notifications, no debugging, no worrying about the next task on your plate. Just you, the road, and wherever the ride takes you.
+There's something incredibly refreshing about getting on the bike, going for a ride, and just having some time to yourself.
 
 I don't think I anticipated how much I'd come to appreciate this little addition to my life.
 
